@@ -11,7 +11,7 @@
 [API 명세]()  
 
 ## 📝 회의록
-
+[첫 모임 + 기획](https://hackmd.io/SpjDirszQTGRyMIh11t3PA)
 
 
 ## 😶 우리의 고민
