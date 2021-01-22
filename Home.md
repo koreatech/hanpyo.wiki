@@ -15,7 +15,7 @@ Welcome to the hanpyo wiki!
 | Week1         | 활동                                   |
 |---------------| -------------------------------------- |
 | Day1          | 팀 그라운드 룰, 일정 설정, 기술 스택 논의, 프로젝트 기능 논의  |
-| Day2          | 기술 스택 선정, 컨벤션 회의(Git Flow, PR, Commit, Issue) |
+| Day2          | 기술 스택 선정, 컨벤션 회의(Git Flow, PR, Commit, Issue, 코딩 스타일), Git Flow 전략 회의 |
 | Day3          |  |
 | Day4          |  |
 | Day5          |  |
