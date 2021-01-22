@@ -8,7 +8,7 @@
 ## 🔖 문서
 
 [스크럼 달력](https://github.com/koreatech/hanpyo/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%8B%AC%EB%A0%A5)  
-[API 명세]
+[API 명세]()  
 
 ## 📝 회의록
 
