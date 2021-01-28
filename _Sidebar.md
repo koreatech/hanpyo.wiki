@@ -19,4 +19,4 @@
 [상태관리 라이브러리 선정](https://github.com/koreatech/hanpyo/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%84%A0%EC%A0%95)
 
 ## 📚 기술 공유
-- [Material-UI]() <br />
+- [Material-UI](https://www.notion.so/material-UI-85626d338f194aedae57284568df781f) <br />
