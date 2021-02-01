@@ -20,3 +20,5 @@
 
 ## 📚 기술 공유
 - [Material-UI](https://www.notion.so/material-UI-85626d338f194aedae57284568df781f) <br />
+- [Mobx](https://www.notion.so/MobX-76e715cf39c842f9932555d8ab739e6f)  
+- [GraphQL과 Apollo](https://www.notion.so/Apollo-GraphQL-4a7b729ab36d46b6af613b7f05c4e096)  
