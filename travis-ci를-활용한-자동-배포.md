@@ -117,3 +117,8 @@ server {
 - 자동 배포를 하면서 CI/CD의 로직에 대해서 알게 되었습니다.
 - 세팅 파일이 하나가 잘못되면 다 안된다는 슬픈 현실 ㅠㅠ
 - 아직 써보지 못한 Jenkins나 webhook을 이용해 배포도 해보고 싶다는 생각이 들었습니다.
+
+## 참고 링크
+- [Travis CI, AWS CodeDeploy, Docker 로 배포 자동화 및 무중단 배포 환경 구축하기 - (1)](https://velog.io/@jeff0720/Travis-CI-AWS-CodeDeploy-Docker-%EB%A1%9C-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%EB%B0%8F-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+- [Travis CI, AWS CodeDeploy, Docker 로 배포 자동화 및 무중단 배포 환경 구축하기 - (2)](https://velog.io/@jeff0720/Travis-CI-AWS-CodeDeploy-Docker-%EB%A1%9C-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%EB%B0%8F-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0-2)
+- [EC2 micro 메모리 부족 현상 해결방법](https://sundries-in-myidea.tistory.com/102)
